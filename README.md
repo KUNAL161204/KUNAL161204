@@ -109,14 +109,15 @@ Architecting scalable backend and distributed systems, building data-intensive f
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KUNAL161204&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KUNAL161204&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KUNAL161204&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KUNAL161204&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" width="48%" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=KUNAL161204&theme=tokyonight&hide_border=true)
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=KUNAL161204&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KUNAL161204&theme=tokyo-night&hide_border=true" alt="Contribution Graph" width="98%" />
+</p>
 
 ---
 
